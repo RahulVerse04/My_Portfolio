@@ -1,0 +1,13 @@
+/* ============================================================
+   COLOR THEME — Change --skin-color to switch the accent
+   Examples:
+     Red    : #ec1839
+     Blue   : #1068ec
+     Purple : #8b10ec
+     Green  : #10ec5a
+     Orange : #ec7010
+   ============================================================ */
+
+:root {
+    --skin-color: #ec1839;
+}
